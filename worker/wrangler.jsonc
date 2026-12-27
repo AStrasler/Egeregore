@@ -1,5 +1,6 @@
 {
-  // Egregore MCP server on Cloudflare Workers. Scaffold only: one `ping` tool.
+  // Egregore coordinator MCP server on Cloudflare Workers: read, write, and review tools behind fail-closed bearer authentication.
+  // `workers_dev` stays false until the owner approves a release.
   // Nothing here enables a public URL, a route, a custom domain, or a binding.
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "egeregore",
