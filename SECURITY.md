@@ -20,7 +20,7 @@ These hold because of GitHub's product behavior or because of a file GitHub read
 
 | Control | How it is enforced |
 | --- | --- |
-| Workflow token scope | The `permissions:` key in each workflow is enforced for `GITHUB_TOKEN`. `CI` is `contents: read`. The other two are `contents: read` and `issues: write`. |
+| Workflow token scope | The `permissions:` key in each workflow is enforced for `GITHUB_TOKEN`. `CI` and `PR format` are `contents: read`. `Issue hygiene` and `Lease watch` are `contents: read` and `issues: write`. |
 | No Actions secrets in this design | No workflow reads `secrets.*`. Nothing in this pull request creates a secret. GitHub does not invent one. |
 | Web issue forms | `.github/ISSUE_TEMPLATE/config.yml` disables blank issues. The web UI requires the form fields and the data-boundary checkbox. |
 | Owner decision comment | The decision job runs only for a comment whose body starts with `Decision:`. It posts a recorded-decision note when the login is `AStrasler`, and a warning otherwise. It does not change labels. The login is attribution, not a verified authorization. |

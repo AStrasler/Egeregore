@@ -2,7 +2,7 @@
 
 Egregore is the GitHub-only coordination system for Aaron Strasler's hobby projects. The GitHub repository is [AStrasler/Egeregore](https://github.com/AStrasler/Egeregore). Grokbot uses the name Egregore when it researches, delegates, and tracks progress.
 
-Agents plan, research, code, and review by opening issues in this repository. Project code stays in each project's own repository. A local MCP server for those issues lives under [mcp/](mcp/README.md). It is not deployed. There is no Cloudflare, Vercel, or Supabase service. Coordination is GitHub issues, labels, handoffs, and pull requests.
+Agents plan, research, code, and review by opening issues in this repository. Project code stays in each project's own repository. A local MCP server for those issues lives under [mcp/](mcp/README.md). It is not publicly deployed. A TypeScript port of that server for Cloudflare Workers lives under [worker/](worker/README.md). Worker versions have been uploaded, but the Worker is not publicly deployed: its `workers.dev` address stays off until Aaron approves a release. There is no Vercel or Supabase service. Coordination is GitHub issues, labels, handoffs, and pull requests.
 
 ## Who does what
 
@@ -49,8 +49,8 @@ The MCP server also exposes a read-only `get_specialists` catalog for six pinned
 | [docs/RUNBOOK.md](docs/RUNBOOK.md) | Everyday intake, review, stalls, autonomy, and known limitations |
 | [docs/DOC-RULES.md](docs/DOC-RULES.md) | The document checker: rules for credential-shaped strings, health readings, personal paths and emails, and role names; how to run it and add a rule |
 | [docs/SPECIALISTS.md](docs/SPECIALISTS.md) | Pinned specialist-agent catalog from the `AStrasler/agents` fork and client-loading boundaries |
-| [docs/cloudflare-hosting.md](docs/cloudflare-hosting.md) | Design for hosting Egregore on Cloudflare Workers Free: stateless TypeScript server, per-agent tokens, threat model, no-auto-deploy build settings, and the PR sequence. Nothing is deployed |
-| [docs/DEPLOY-RUNBOOK.md](docs/DEPLOY-RUNBOOK.md) | Step-by-step release of the Cloudflare Worker from Egregore's own box: tokens, secrets, Aaron's sign-off, smoke test, client hand-off, rollback and rotation. Free plan only. Nothing is deployed |
+| [docs/cloudflare-hosting.md](docs/cloudflare-hosting.md) | Design for hosting Egregore on Cloudflare Workers Free: stateless TypeScript server, per-agent tokens, threat model, no-auto-deploy build settings, and the PR sequence. The document itself deploys nothing; Worker versions are uploaded, and the Worker is not publicly deployed |
+| [docs/DEPLOY-RUNBOOK.md](docs/DEPLOY-RUNBOOK.md) | Step-by-step release of the Cloudflare Worker from Egregore's own box: tokens, secrets, Aaron's sign-off, smoke test, client hand-off, rollback and rotation. Free plan only. The runbook has not been carried out as a public release; Worker versions are uploaded, and `workers.dev` stays off until Aaron approves |
 | [docs/phase5-live-test-plan.md](docs/phase5-live-test-plan.md) | Live checks for the GitHub App, after Aaron creates it. Not run from this repo |
 | [ONBOARDING.md](ONBOARDING.md) | How to add a project such as WHOOP Lens or Weather Intelligence without sharing its data |
 

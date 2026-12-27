@@ -1349,7 +1349,7 @@ class RepoPolicyTests(unittest.TestCase):
         self.assertIn("larger runners", security)
         self.assertIn("SECURITY.md#switching-this-repository-to-private", operations)
         self.assertIn("mcp/README.md", readme)
-        self.assertIn("no Cloudflare, Vercel, or Supabase service", readme)
+        self.assertIn("no Vercel or Supabase service", readme)
         self.assertIn("WHOOP-Lens", onboarding)
         self.assertIn("does not grant", onboarding)
 
